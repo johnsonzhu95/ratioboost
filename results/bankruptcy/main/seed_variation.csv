@@ -1,0 +1,56 @@
+detector,metric,seeds,mean,sd
+RatioBoost,auc,5,0.894222,0.00236479
+RatioBoost,ndcg,5,0.644798,0.0853041
+RatioBoost,sensitivity,5,0.135403,0.0125329
+RatioBoost,precision,5,0.600966,0.0991869
+RatioBoost,ap,5,0.402109,0.0174719
+RatioBoost (with raw items),auc,5,0.906893,0.00330603
+RatioBoost (with raw items),ndcg,5,0.568482,0.11552
+RatioBoost (with raw items),sensitivity,5,0.145161,0.0120553
+RatioBoost (with raw items),precision,5,0.554589,0.101343
+RatioBoost (with raw items),ap,5,0.435327,0.0237634
+RUSBoost (raw),auc,5,0.901748,0.00378291
+RUSBoost (raw),ndcg,5,0.803801,0.0189062
+RUSBoost (raw),sensitivity,5,0.181617,0.0175682
+RUSBoost (raw),precision,5,0.797101,0.0229151
+RUSBoost (raw),ap,5,0.498455,0.00762465
+XGBoost,auc,5,0.913494,0.00182599
+XGBoost,ndcg,5,0.761065,0.0611585
+XGBoost,sensitivity,5,0.166931,0.00453952
+XGBoost,precision,5,0.718841,0.0809197
+XGBoost,ap,5,0.51435,0.0132911
+LightGBM (raw),auc,5,0.90824,0.00256858
+LightGBM (raw),ndcg,5,0.644936,0.0408395
+LightGBM (raw),sensitivity,5,0.164902,0.00929622
+LightGBM (raw),precision,5,0.627536,0.0121255
+LightGBM (raw),ap,5,0.479166,0.00861898
+LightGBM (raw+ratios),auc,5,0.920517,0.00120891
+LightGBM (raw+ratios),ndcg,5,0.791002,0.0180894
+LightGBM (raw+ratios),sensitivity,5,0.168284,0.0121716
+LightGBM (raw+ratios),precision,5,0.77971,0.015876
+LightGBM (raw+ratios),ap,5,0.511624,0.0124934
+Random forest,auc,5,0.920505,0.00174969
+Random forest,ndcg,5,0.77879,0.0600276
+Random forest,sensitivity,5,0.180941,0.00909958
+Random forest,precision,5,0.766667,0.0764141
+Random forest,ap,5,0.50617,0.0110288
+Additive stumps,auc,5,0.900498,0.00400552
+Additive stumps,ndcg,5,0.757427,0.0120786
+Additive stumps,sensitivity,5,0.150506,0.00929622
+Additive stumps,precision,5,0.756522,0.0121255
+Additive stumps,ap,5,0.467027,0.00660442
+Neural network,auc,5,0.843946,0.00980326
+Neural network,ndcg,5,0.609946,0.103874
+Neural network,sensitivity,5,0.125878,0.0183742
+Neural network,precision,5,0.55942,0.0930595
+Neural network,ap,5,0.349494,0.0249894
+Logit (Altman ratios),auc,1,0.843132,
+Logit (Altman ratios),ndcg,1,0.245746,
+Logit (Altman ratios),sensitivity,1,0.0478261,
+Logit (Altman ratios),precision,1,0.210145,
+Logit (Altman ratios),ap,1,0.223725,
+Logit (raw+ratios),auc,1,0.864041,
+Logit (raw+ratios),ndcg,1,0.35333,
+Logit (raw+ratios),sensitivity,1,0.0764811,
+Logit (raw+ratios),precision,1,0.335749,
+Logit (raw+ratios),ap,1,0.318849,

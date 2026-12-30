@@ -1,0 +1,109 @@
+{
+  "config": {
+    "dataset": "aaer",
+    "split": {
+      "kind": "rolling",
+      "periods": [
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014
+      ],
+      "train_start": 1991,
+      "gap": 2,
+      "case_policy": "relabel"
+    },
+    "seeds": 5,
+    "n_jobs": 2,
+    "detectors": [
+      {
+        "name": "ratioboost",
+        "label": "RatioBoost"
+      },
+      {
+        "name": "agx",
+        "label": "AGX"
+      },
+      {
+        "name": "trace",
+        "label": "TRACE"
+      },
+      {
+        "name": "rusboost",
+        "label": "RUSBoost (raw)"
+      },
+      {
+        "name": "rusboost",
+        "label": "RUSBoost (ratios)",
+        "params": {
+          "inputs": "ratios"
+        }
+      },
+      {
+        "name": "xgboost",
+        "label": "XGBoost",
+        "params": {
+          "inputs": "raw+ratios"
+        }
+      },
+      {
+        "name": "lightgbm",
+        "label": "LightGBM (raw)"
+      },
+      {
+        "name": "lightgbm",
+        "label": "LightGBM (raw+ratios)",
+        "params": {
+          "inputs": "raw+ratios"
+        }
+      },
+      {
+        "name": "random_forest",
+        "label": "Random forest",
+        "params": {
+          "inputs": "raw+ratios"
+        }
+      },
+      {
+        "name": "additive_stumps",
+        "label": "Additive stumps",
+        "params": {
+          "inputs": "raw+ratios"
+        }
+      },
+      {
+        "name": "neural_network",
+        "label": "Neural network",
+        "params": {
+          "inputs": "raw+ratios"
+        }
+      },
+      {
+        "name": "logit",
+        "label": "Logit (ratios)",
+        "params": {
+          "inputs": "ratios"
+        }
+      },
+      {
+        "name": "balanced_logit",
+        "label": "Logit (raw+ratios)",
+        "params": {
+          "inputs": "raw+ratios"
+        }
+      }
+    ]
+  },
+  "environment": {
+    "python": "3.13.18",
+    "ratioboost": "0.1.0",
+    "lightgbm": "4.7.0",
+    "xgboost": "3.5.0",
+    "scikit-learn": "1.9.1",
+    "imbalanced-learn": "0.14.2",
+    "numpy": "2.5.3",
+    "pandas": "3.0.5"
+  }
+}

@@ -1,0 +1,23 @@
+# Bankruptcy in the year after the statements, published split: training until 2014, test 2016-2018.
+# All detectors keep the settings of the misstatement benchmark. The variant with raw items was
+# chosen on earlier years, see validation.yaml.
+dataset: bankruptcy
+split:
+  kind: train_once
+  train_start: 2001
+  train_end: 2014
+  periods: [2016, 2017, 2018]
+seeds: 5
+n_jobs: 2
+detectors:
+  - {name: ratioboost, label: RatioBoost}
+  - {name: ratioboost, label: RatioBoost (with raw items), params: {include_raw: true}}
+  - {name: rusboost, label: RUSBoost (raw)}
+  - {name: xgboost, label: XGBoost, params: {inputs: raw+ratios}}
+  - {name: lightgbm, label: LightGBM (raw)}
+  - {name: lightgbm, label: LightGBM (raw+ratios), params: {inputs: raw+ratios}}
+  - {name: random_forest, label: Random forest, params: {inputs: raw+ratios}}
+  - {name: additive_stumps, label: Additive stumps, params: {inputs: raw+ratios}}
+  - {name: neural_network, label: Neural network, params: {inputs: raw+ratios}}
+  - {name: logit, label: Logit (Altman ratios), params: {inputs: ratios}}
+  - {name: balanced_logit, label: Logit (raw+ratios), params: {inputs: raw+ratios}}

@@ -1,0 +1,36 @@
+detector,metric,seeds,mean,sd
+RatioBoost,auc,3,0.721808,0.00204723
+RatioBoost,ndcg,3,0.046261,0.00450804
+RatioBoost,sensitivity,3,0.0459937,0.00353773
+RatioBoost,precision,3,0.0352704,0.00349344
+RatioBoost,ap,3,0.0227764,0.0013383
+AGX,auc,3,0.730236,0.00216588
+AGX,ndcg,3,0.031573,0.000749516
+AGX,sensitivity,3,0.0312942,0.00120107
+AGX,precision,3,0.0256476,0.00132372
+AGX,ap,3,0.0183922,0.000412891
+TRACE,auc,3,0.707184,0.00428126
+TRACE,ndcg,3,0.0579571,0.00499268
+TRACE,sensitivity,3,0.0348658,0.00139654
+TRACE,precision,3,0.0263128,0.000808757
+TRACE,ap,3,0.0273408,0.00159076
+RUSBoost (raw),auc,3,0.717,0.00821379
+RUSBoost (raw),ndcg,3,0.0305599,0.00177351
+RUSBoost (raw),sensitivity,3,0.0325154,0.00166619
+RUSBoost (raw),precision,3,0.024767,0.00161526
+RUSBoost (raw),ap,3,0.017831,0.00088293
+LightGBM (raw),auc,3,0.712646,0.00816686
+LightGBM (raw),ndcg,3,0.0378826,0.00458288
+LightGBM (raw),sensitivity,3,0.0372164,0.00201176
+LightGBM (raw),precision,3,0.0276885,0.000852494
+LightGBM (raw),ap,3,0.0187542,0.00159151
+LightGBM (raw+ratios),auc,3,0.715789,0.00229443
+LightGBM (raw+ratios),ndcg,3,0.0450495,0.00125549
+LightGBM (raw+ratios),sensitivity,3,0.0380729,0.00293875
+LightGBM (raw+ratios),precision,3,0.0272865,0.00140308
+LightGBM (raw+ratios),ap,3,0.0208773,0.000450887
+Logit (ratios),auc,1,0.722053,
+Logit (ratios),ndcg,1,0.0250244,
+Logit (ratios),sensitivity,1,0.0370762,
+Logit (ratios),precision,1,0.0173385,
+Logit (ratios),ap,1,0.0137891,

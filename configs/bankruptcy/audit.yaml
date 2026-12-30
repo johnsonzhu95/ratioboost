@@ -1,0 +1,13 @@
+# Detectors for `ratioboost audit rescaling` and `ratioboost audit stability`.
+dataset: bankruptcy
+split:
+  kind: train_once
+  train_start: 2001
+  train_end: 2014
+  periods: [2016, 2017, 2018]
+seeds: 5
+detectors:
+  - {name: ratioboost, label: RatioBoost}
+  - {name: ratioboost, label: RatioBoost (with raw items), params: {include_raw: true}}
+  - {name: xgboost, label: XGBoost, params: {inputs: raw+ratios}}
+  - {name: lightgbm, label: LightGBM (raw)}

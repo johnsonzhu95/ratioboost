@@ -1,0 +1,4 @@
+detector,auc,ndcg,sensitivity,precision,ap
+RatioBoost,0.843351,0.64194,0.0464541,0.604167,0.46943
+RatioBoost (with raw items),0.856613,0.767984,0.0587647,0.770833,0.516844
+LightGBM (raw),0.8504,0.789633,0.0623422,0.770833,0.529004

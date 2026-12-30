@@ -1,0 +1,89 @@
+{
+  "config": {
+    "dataset": "aaer",
+    "split": {
+      "kind": "rolling",
+      "periods": [
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008
+      ],
+      "train_start": 1991,
+      "gap": 2
+    },
+    "seeds": 2,
+    "n_jobs": 2,
+    "detectors": [
+      {
+        "name": "ratioboost",
+        "label": "level + dynamic + peer"
+      },
+      {
+        "name": "ratioboost",
+        "label": "level",
+        "params": {
+          "views": [
+            "level"
+          ]
+        }
+      },
+      {
+        "name": "ratioboost",
+        "label": "level + peer",
+        "params": {
+          "views": [
+            "level",
+            "peer"
+          ]
+        }
+      },
+      {
+        "name": "ratioboost",
+        "label": "level + dynamic",
+        "params": {
+          "views": [
+            "level",
+            "dynamic"
+          ]
+        }
+      },
+      {
+        "name": "ratioboost",
+        "label": "dynamic + peer",
+        "params": {
+          "views": [
+            "dynamic",
+            "peer"
+          ]
+        }
+      },
+      {
+        "name": "ratioboost",
+        "label": "ratios to total assets only",
+        "params": {
+          "anchor": "at"
+        }
+      },
+      {
+        "name": "ratioboost",
+        "label": "raw + level + dynamic + peer",
+        "params": {
+          "include_raw": true
+        }
+      }
+    ]
+  },
+  "environment": {
+    "python": "3.13.18",
+    "ratioboost": "0.1.0",
+    "lightgbm": "4.7.0",
+    "xgboost": "3.5.0",
+    "scikit-learn": "1.9.1",
+    "imbalanced-learn": "0.14.2",
+    "numpy": "2.5.3",
+    "pandas": "3.0.5"
+  }
+}

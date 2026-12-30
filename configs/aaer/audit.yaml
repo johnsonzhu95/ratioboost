@@ -1,0 +1,15 @@
+# Detectors for `ratioboost audit rescaling` and `ratioboost audit stability`.
+# AGX and TRACE are ensembles by construction and are audited with a single seed.
+dataset: aaer
+split:
+  kind: rolling
+  periods: [2003, 2004, 2005, 2006, 2007, 2008]
+  train_start: 1991
+  gap: 2
+seeds: 5
+n_jobs: 2
+detectors:
+  - {name: ratioboost, label: RatioBoost}
+  - {name: agx, label: AGX, seeds: 1}
+  - {name: trace, label: TRACE, seeds: 1}
+  - {name: lightgbm, label: LightGBM (raw)}

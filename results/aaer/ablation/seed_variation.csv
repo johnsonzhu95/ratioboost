@@ -1,0 +1,36 @@
+detector,metric,seeds,mean,sd
+level + dynamic + peer,auc,2,0.711221,0.00321668
+level + dynamic + peer,ndcg,2,0.0373466,0.011629
+level + dynamic + peer,sensitivity,2,0.0294557,0.0037399
+level + dynamic + peer,precision,2,0.0254103,0.00396166
+level + dynamic + peer,ap,2,0.0239386,0.00420738
+level,auc,2,0.689384,0.0055415
+level,ndcg,2,0.0169827,0.000437113
+level,sensitivity,2,0.0185988,0.00110362
+level,precision,2,0.0154947,0.00185718
+level,ap,2,0.0173942,0.000242875
+level + peer,auc,2,0.717134,0.00386219
+level + peer,ndcg,2,0.0343768,0.00137094
+level + peer,sensitivity,2,0.0332149,0.00373567
+level + peer,precision,2,0.0255095,0.00017359
+level + peer,ap,2,0.0227606,0.00103923
+level + dynamic,auc,2,0.687423,0.00156987
+level + dynamic,ndcg,2,0.0204165,0.00547464
+level + dynamic,sensitivity,2,0.0238286,0.0153232
+level + dynamic,precision,2,0.0210687,0.0100207
+level + dynamic,ap,2,0.0184389,0.00109583
+dynamic + peer,auc,2,0.688309,0.00109651
+dynamic + peer,ndcg,2,0.0477595,0.0051644
+dynamic + peer,sensitivity,2,0.0411765,0.000482289
+dynamic + peer,precision,2,0.0297703,0.00200461
+dynamic + peer,ap,2,0.0237728,0.00153517
+ratios to total assets only,auc,2,0.705092,0.00494163
+ratios to total assets only,ndcg,2,0.0260416,0.000548128
+ratios to total assets only,sensitivity,2,0.0272693,0
+ratios to total assets only,precision,2,0.022656,0
+ratios to total assets only,ap,2,0.0205701,0.00109278
+raw + level + dynamic + peer,auc,2,0.714781,0.00506377
+raw + level + dynamic + peer,ndcg,2,0.0333391,0.00181871
+raw + level + dynamic + peer,sensitivity,2,0.0309299,0.00465083
+raw + level + dynamic + peer,precision,2,0.0254338,0.00399495
+raw + level + dynamic + peer,ap,2,0.0230375,0.00202479

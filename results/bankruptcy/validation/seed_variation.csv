@@ -1,0 +1,16 @@
+detector,metric,seeds,mean,sd
+RatioBoost,auc,5,0.839208,0.00347288
+RatioBoost,ndcg,5,0.713375,0.0349352
+RatioBoost,sensitivity,5,0.055766,0.00268617
+RatioBoost,precision,5,0.695833,0.0279508
+RatioBoost,ap,5,0.462453,0.0143876
+RatioBoost (with raw items),auc,5,0.853129,0.00288055
+RatioBoost (with raw items),ndcg,5,0.755449,0.0738938
+RatioBoost (with raw items),sensitivity,5,0.0592066,0.00713615
+RatioBoost (with raw items),precision,5,0.75,0.0896076
+RatioBoost (with raw items),ap,5,0.513432,0.0103448
+LightGBM (raw),auc,5,0.848039,0.00325914
+LightGBM (raw),ndcg,5,0.761625,0.0373576
+LightGBM (raw),sensitivity,5,0.0614162,0.002097
+LightGBM (raw),precision,5,0.770833,0.0294628
+LightGBM (raw),ap,5,0.522781,0.00820235

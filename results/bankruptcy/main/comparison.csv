@@ -1,0 +1,31 @@
+detector,metric,difference,ci_low,ci_high,p
+Additive stumps,auc,-0.00316882,-0.0275093,0.0224068,0.607
+Additive stumps,ap,-0.0551235,-0.1256,0.0164124,0.936
+Additive stumps,ndcg,-0.0956488,-0.35293,0.0795036,0.702
+LightGBM (raw),auc,-0.0119749,-0.0355305,0.0136247,0.816
+LightGBM (raw),ap,-0.075835,-0.160494,0.0052066,0.967
+LightGBM (raw),ndcg,0.0157916,-0.371698,0.328118,0.471
+LightGBM (raw+ratios),auc,-0.0238182,-0.0468237,-0.00137259,0.984
+LightGBM (raw+ratios),ap,-0.100651,-0.174067,-0.0322598,0.997
+LightGBM (raw+ratios),ndcg,-0.137961,-0.439503,0.131574,0.85
+Logit (Altman ratios),auc,0.0552568,0.0253438,0.0890771,0
+Logit (Altman ratios),ap,0.185535,0.0931279,0.27999,0
+Logit (Altman ratios),ndcg,0.402903,-0.00111224,0.751486,0.028
+Logit (raw+ratios),auc,0.0342756,0.0053892,0.0654204,0.011
+Logit (raw+ratios),ap,0.0833589,-0.00297805,0.171117,0.031
+Logit (raw+ratios),ndcg,0.227461,-0.200315,0.619987,0.141
+Neural network,auc,0.0385325,0.0022914,0.0777183,0.017
+Neural network,ap,0.0285232,-0.0588243,0.124431,0.257
+Neural network,ndcg,0.0699043,-0.283955,0.463964,0.367
+Random forest,auc,-0.0236132,-0.0471525,0.00171711,0.963
+Random forest,ap,-0.0983661,-0.174732,-0.026252,0.997
+Random forest,ndcg,-0.138225,-0.398737,0.0814785,0.899
+RatioBoost (with raw items),auc,-0.0136399,-0.0224207,-0.00569176,1
+RatioBoost (with raw items),ap,-0.027681,-0.0668356,0.0113551,0.923
+RatioBoost (with raw items),ndcg,0.147722,-0.0315156,0.348923,0.163
+RUSBoost (raw),auc,-0.00752936,-0.0367583,0.0280817,0.679
+RUSBoost (raw),ap,-0.097514,-0.176114,-0.0190683,0.993
+RUSBoost (raw),ndcg,-0.146307,-0.404779,0.0286241,0.897
+XGBoost,auc,-0.0170123,-0.0391659,0.00571195,0.915
+XGBoost,ap,-0.0995654,-0.170236,-0.0272375,0.996
+XGBoost,ndcg,-0.111559,-0.420509,0.188984,0.803

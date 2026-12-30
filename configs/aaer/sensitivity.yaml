@@ -1,0 +1,17 @@
+# One-at-a-time changes of the learner settings.
+dataset: aaer
+split:
+  kind: rolling
+  periods: [2003, 2004, 2005, 2006, 2007, 2008]
+  train_start: 1991
+  gap: 2
+seeds: 1
+n_jobs: 2
+detectors:
+  - {name: ratioboost, label: default}
+  - {name: ratioboost, label: 100 trees, params: {n_rounds: 100}}
+  - {name: ratioboost, label: 400 trees, params: {n_rounds: 400}}
+  - {name: ratioboost, label: 7 leaves, params: {num_leaves: 7}}
+  - {name: ratioboost, label: 31 leaves, params: {num_leaves: 31}}
+  - {name: ratioboost, label: feature fraction 0.1, params: {feature_fraction: 0.1}}
+  - {name: ratioboost, label: feature fraction 0.6, params: {feature_fraction: 0.6}}

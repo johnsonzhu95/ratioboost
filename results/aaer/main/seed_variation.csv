@@ -1,0 +1,66 @@
+detector,metric,seeds,mean,sd
+RatioBoost,auc,5,0.708479,0.00355822
+RatioBoost,ndcg,5,0.0399183,0.00644946
+RatioBoost,sensitivity,5,0.0359362,0.00648001
+RatioBoost,precision,5,0.0310459,0.00596475
+RatioBoost,ap,5,0.0232829,0.00224724
+AGX,auc,5,0.721744,0.00222262
+AGX,ndcg,5,0.0281427,0.00259044
+AGX,sensitivity,5,0.0304207,0.00476293
+AGX,precision,5,0.0259046,0.00415034
+AGX,ap,5,0.0200705,0.000537723
+TRACE,auc,5,0.717432,0.00425091
+TRACE,ndcg,5,0.0304323,0.00404309
+TRACE,sensitivity,5,0.0323072,0.00731778
+TRACE,precision,5,0.0276675,0.00671934
+TRACE,ap,5,0.0205029,0.000639049
+RUSBoost (raw),auc,5,0.713686,0.00230339
+RUSBoost (raw),ndcg,5,0.0178657,0.00572944
+RUSBoost (raw),sensitivity,5,0.0222571,0.00723361
+RUSBoost (raw),precision,5,0.02023,0.00505872
+RUSBoost (raw),ap,5,0.017416,0.000349483
+RUSBoost (ratios),auc,5,0.659231,0.00497699
+RUSBoost (ratios),ndcg,5,0.0323226,0.00582103
+RUSBoost (ratios),sensitivity,5,0.0302622,0.00571934
+RUSBoost (ratios),precision,5,0.02098,0.00549595
+RUSBoost (ratios),ap,5,0.0183179,0.00187683
+XGBoost,auc,5,0.70197,0.00375414
+XGBoost,ndcg,5,0.0248069,0.0034792
+XGBoost,sensitivity,5,0.0271876,0.00350591
+XGBoost,precision,5,0.0237107,0.0032023
+XGBoost,ap,5,0.0178194,0.00051834
+LightGBM (raw),auc,5,0.70795,0.0047331
+LightGBM (raw),ndcg,5,0.0222461,0.00364095
+LightGBM (raw),sensitivity,5,0.0262772,0.00496367
+LightGBM (raw),precision,5,0.0241868,0.00323747
+LightGBM (raw),ap,5,0.0171113,0.000154902
+LightGBM (raw+ratios),auc,5,0.700247,0.00312504
+LightGBM (raw+ratios),ndcg,5,0.0252031,0.00442304
+LightGBM (raw+ratios),sensitivity,5,0.0284498,0.00419799
+LightGBM (raw+ratios),precision,5,0.0248312,0.00364891
+LightGBM (raw+ratios),ap,5,0.0174827,0.000851485
+Random forest,auc,5,0.685541,0.00822384
+Random forest,ndcg,5,0.0132871,0.00299401
+Random forest,sensitivity,5,0.0168892,0.00446125
+Random forest,precision,5,0.0168193,0.0039625
+Random forest,ap,5,0.0150805,0.000443361
+Additive stumps,auc,5,0.671869,0.00265706
+Additive stumps,ndcg,5,0.0295193,0.0044756
+Additive stumps,sensitivity,5,0.0320852,0.00474091
+Additive stumps,precision,5,0.0287672,0.00460737
+Additive stumps,ap,5,0.0167547,0.000461126
+Neural network,auc,5,0.640638,0.0202794
+Neural network,ndcg,5,0.032843,0.00867992
+Neural network,sensitivity,5,0.0349283,0.00740046
+Neural network,precision,5,0.0254547,0.00634985
+Neural network,ap,5,0.0159539,0.00262822
+Logit (ratios),auc,1,0.690729,
+Logit (ratios),ndcg,1,0.0294704,
+Logit (ratios),sensitivity,1,0.0373737,
+Logit (ratios),precision,1,0.019774,
+Logit (ratios),ap,1,0.0178991,
+Logit (raw+ratios),auc,1,0.680927,
+Logit (raw+ratios),ndcg,1,0.0048852,
+Logit (raw+ratios),sensitivity,1,0.00657727,
+Logit (raw+ratios),precision,1,0.00564972,
+Logit (raw+ratios),ap,1,0.0147734,
